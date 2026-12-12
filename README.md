@@ -1,4 +1,4 @@
-- Hi, I’m @Hrianky
+
 
 -I’m currently learning JavaScript, Lua HTML and Arduino.
 
@@ -6,7 +6,7 @@
 
 
 
-Contact: yankeyx@gmail.com
+
 
 
 
